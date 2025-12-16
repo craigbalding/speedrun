@@ -91,7 +91,7 @@ Speedrun nudges Claude about your setup so you don't have to. Repeatedly.
 
 **Use cases:**
 - Block commands that don't work in your environment (e.g., `docker` when Docker CLI isn't available)
-- Enforce coding standards for on-the-fly code (e.g., prefer `httpx` over `requests`).  This is not a substute for CLAUDE.md, but a nudge
+- Enforce coding standards for on-the-fly code (e.g., prefer `httpx` over `requests`). This is not a substitute for CLAUDE.md, but a nudge
 - Reduce - but not eliminate - the risk of dangerous operations (e.g., `rm -rf /`, `git reset --hard`)
 - Correct common path mistakes
 
